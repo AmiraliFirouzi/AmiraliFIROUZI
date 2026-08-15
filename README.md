@@ -29,3 +29,8 @@
   <img src="https://media1.tenor.com/m/NeRnYA8o6g0AAAAC/naruto-running.gif" width="250" alt="naruto running"/>
 
 </div>
+
+<br/>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=FF6F00FF&center=true&vCenter=true&random=false&width=500&height=40&lines=%E2%80%9CI%E2%80%99m+not+gonna+take+back+my+words...%22;%22That+is+my+nindo%2C+my+ninja+way!%22+%F0%9F%94%A5" alt="Nindo" />
+</div>
