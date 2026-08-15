@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
+  
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=FF6F00FF&center=true&vCenter=True&random=false&width=800&height=100&lines=%F0%9F%91%8B+Hi%2C+I'm+AmirAli;%F0%9F%93%9A+Data+Science+Student;%F0%9F%93%8A+Passionate+about+Statistics;%F0%9F%A4%96+Building+ML+%26+DL+models;%F0%9F%A7%A0+Exploring+NLP+%26+LLMs" alt="Typing SVG" />
+  
+  <br/>
 
-<!--
-**AmiraliFirouzi/AmiraliFIROUZI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h3>🍃 Data Shinobi on the Path</h3>
+  
+  <p>
+    I'm AmirAli, a Data Science student actively training and leveling up! 🍥
+    <br/>
+    I have a strong passion for <b>Statistics</b> and working hands-on with data.
+    <br/>
+    I'm currently putting in the effort to learn and build with <b>ML, DL, and NLP</b>, with a deep focus on understanding <b>Transformers & LLMs</b>. 🧠
+    <br/>
+    On the path to becoming a Data Sennin—always curious, always pushing forward! ⚡
+  </p>
 
-Here are some ideas to get you started:
+  <br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    <code>🔥 Training Arc: ML & DL</code> &nbsp;•&nbsp;
+    <code>🍥 Stats & Data</code> &nbsp;•&nbsp;
+    <code>👁️ Focus: NLP & Transformers</code>
+  </p>
+
+  <br/>
+
+  <img src="https://media1.tenor.com/m/NeRnYA8o6g0AAAAC/naruto-running.gif" width="250" alt="naruto running"/>
+
+</div>
