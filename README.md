@@ -26,7 +26,8 @@
 
   <br/>
 
-  <img src="https://media1.tenor.com/m/NeRnYA8o6g0AAAAC/naruto-running.gif" width="250" alt="naruto running"/>
+<img width="320" height="200" alt="naruto-uzumaki-intense-stare-with-fiery-chakra-aura-gif-desktop-wallpaper-preview" src="https://github.com/user-attachments/assets/4bff4d13-a9c8-4366-8955-41c732b4b04b" />
+
 
 </div>
 
